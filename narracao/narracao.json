@@ -1,0 +1,47 @@
+{
+  "dia1": [
+    ["hook", "Sua planilha de clientes é de graça. O que ela custa, não."],
+    ["problema", "Procurar um contato. Conferir se já foi atendido. Refazer um orçamento que sumiu. Isso é tempo que ninguém mede."],
+    ["numero", "Tempo perdido por vendedor: vinte e quatro horas por mês, procurando o que já devia estar organizado. Estimativa ilustrativa, não é dado de pesquisa."],
+    ["virada", "A planilha não cobra mensalidade. Cobra em hora de vendedor."],
+    ["cta", "Dá pra sair disso. Comenta planilha."]
+  ],
+  "dia2": [
+    ["hook", "Uátsapi mais cê-erre-eme. A venda não foi perdida no preço. Foi perdida às quatorze e doze."],
+    ["problema", "A mensagem chegou. Ninguém viu. Duas horas depois o cliente já estava falando com outro. Não é falta de esforço. É falta de fila."],
+    ["linha", "Um lead no uátsapi, sem processo. Quatorze e doze: a mensagem chega. Quatorze e quarenta: ninguém assumiu o atendimento. Dezesseis e cinco: o cliente procura o concorrente. Dezoito horas: alguém responde. Tarde."],
+    ["curva", "A chance de resposta cai junto com o relógio. Do primeiro minuto até duas horas depois. Ilustração do conceito, não é dado de pesquisa."],
+    ["cta", "Resposta rápida é processo, não disciplina. Chama a gente no número da tela."]
+  ],
+  "dia3": [
+    ["hook", "Funil de vendas. Você não tem um funil. Você tem uma lista de pessoas."],
+    ["problema", "Funil é saber em que etapa cada negociação está, e o que acontece depois dela. Sem isso, lead quente espera na mesma fila do frio."],
+    ["funil", "O que um funil organiza: contato, qualificação, proposta, fechamento."],
+    ["virada", "Organizar não é burocracia. É parar de tratar todo mundo igual."],
+    ["cta", "Mostra isso na próxima reunião. Salva esse Reel."]
+  ],
+  "dia4": [
+    ["hook", "Inteligência artificial no atendimento. Todo mundo já foi maltratado por um robô. Não é disso que eu tô falando."],
+    ["problema", "Inteligência artificial no atendimento não é um robô respondendo errado mais rápido. É separar o repetitivo do que precisa de gente."],
+    ["comparacao", "O que a inteligência artificial deve e não deve fazer. Faz bem: triar o que chega, responder a dúvida repetida, puxar o histórico do cliente. Não deve fazer: fechar negociação sozinha, decidir exceção, fingir que é humano."],
+    ["cta", "Inteligência artificial boa te entrega a conversa pronta. Não te substitui. Qual robô já te irritou?"]
+  ],
+  "dia5": [
+    ["hook", "Cê-erre-eme. Se você respondeu sim pra dois, já passou da hora."],
+    ["checklist", "Três sinais de que sua empresa já precisava de cê-erre-eme. Um: perguntam em que pé está o cliente X e ninguém sabe sem procurar. Dois: um vendedor sai da empresa e leva os contatos junto. Três: você descobre que esqueceu um orçamento quando o cliente cobra."],
+    ["virada", "Nenhum desses é problema de esforço. Todos são problema de sistema."],
+    ["cta", "Alguém aí vive isso. Marca essa pessoa."]
+  ],
+  "dia6": [
+    ["hook", "Gestão de leads. O lead não some em uma semana. Some no primeiro dia."],
+    ["linha", "As primeiras vinte e quatro horas de um lead. Hora zero: o contato chega. Duas horas: alguém atende. Seis horas: nada foi registrado. Vinte e quatro horas: ninguém lembra o que foi combinado."],
+    ["virada", "Quando nada fica registrado, todo retorno começa do zero. O cliente repete tudo. E percebe."],
+    ["cta", "Não é correr mais. É não recomeçar. Comenta vinte e quatro horas."]
+  ],
+  "dia7": [
+    ["hook", "Indicadores. Reunião de segunda sem esses quatro números é conversa, não gestão."],
+    ["painel", "O painel da segunda-feira. Leads novos na semana: vinte e sete. Parados há mais de sete dias: nove. Conversão por etapa: dezoito por cento. Ticket médio: três mil e quatrocentos reais. Números ilustrativos."],
+    ["virada", "Se você precisa abrir cinco lugares pra achar isso, o problema já está achado."],
+    ["cta", "Segunda-feira resolvida em um painel. Salva pra segunda."]
+  ]
+}
